@@ -28,7 +28,7 @@ Welcome to my personal **INE Security Lab Tracker**! Here I document every lab I
 Track completion across all INE certification categories:
 
 - [x] **eJPT** — Junior Penetration Tester (13/?)
-- [x] **eCPPT** — Certified Professional Penetration Tester (1/?)
+- [x] **eCPPT** — Certified Professional Penetration Tester (2/?)
 - [x] **eWPT** — Web Application Penetration Tester (1/?)
 - [ ] **eMAPT** — Mobile Application Penetration Tester (0/?)
 - [ ] **WAPT** — Web Application Penetration Testing (0/?)
@@ -59,6 +59,7 @@ Track completion across all INE certification categories:
 | 2026-11-20 | eJPT | Web Application Penetration Testing CTF 1 | Easy-Med | Local File Inclusion / Path Traversal (/flag.txt), Dirb directory enumeration & JSON data exposure (/secured/), Hydra HTTP POST form brute-force, SQL injection login bypass (admin'--) | [Walkthrough](./eJPT/Web-Application-Penetration-Testing/Web-Application-Penetration-Testing-CTF-1/README.md) |
 | 2026-11-23 | eWPT | Introduction to Web Application Security Testing CTF 1 | Easy | Robots.txt sensitive path disclosure, unreferenced backup config leakage (.bak), HTTP custom response header inspection, REST API HTTP method tampering (DELETE), SQLite search SQL injection (' OR 1=1 --) | [Walkthrough](./eWPT/Introduction-to-Web-Application-Security-Testing/Introduction-to-Web-Application-Security-Testing-CTF-1/README.md) |
 | 2026-12-11 | eCPPT | Web Application Penetration Testing CTF 1 | Easy | Dirb & Gobuster endpoint discovery, robots.txt & sitemap.xml comment leakage, unvalidated /view_file parameter access (secret.txt), hidden /special directory, Path Traversal (/etc/passwd) | [Walkthrough](./eCPPT/Web-Application-Penetration-Testing/Web-Application-Penetration-Testing-CTF-1/README.md) |
+| 2026-12-11 | eCPPT | Web Application Penetration Testing CTF 2 | Easy-Med | Client-side eval() source inspection, /search SQL injection (admin' or 2 LIKE 2--), hidden user enumeration, IDOR on /profile/<id> | [Walkthrough](./eCPPT/Web-Application-Penetration-Testing/Web-Application-Penetration-Testing-CTF-2/README.md) |
 
 ---
 
